@@ -5,7 +5,7 @@
 I build AI applications and do research across AI, agents and computer science. I'm pursuing a **BS in Computer Science (AI) at Sukkur IBA
 University, expected August 2027**.
 
-[LinkedIn](https://www.linkedin.com/in/asadsaleemsahto/) · [Kaggle](https://www.kaggle.com/asadsahto) · [Portfolio](https://asadsahto.netlify.app/) · [Email](mailto:asadsaleemsahto@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/asadsaleemsahto/) · [Kaggle](https://www.kaggle.com/asadsahto) · [Portfolio](https://asadsaleem.tech/) · [Email](mailto:asadsaleemsahto@gmail.com)
 
 ### Research
 
